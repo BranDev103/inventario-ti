@@ -28,25 +28,26 @@ $pdf->AddPage();
 
 $pdf->SetFont('Arial', 'BI', 10);
 
-$pdf->Cell(40, 7, '', 'TLR', 0);
-$pdf->Cell(60, 7, ' CLAVE: ' . $equipo['clave'], 'TR', 0);
-$pdf->Cell(50, 7, '', 'TR', 1, 'C');
-
-$pdf->Cell(40, 7, '', 'LR', 0);
-$pdf->Cell(60, 7, ' TIPO: ' . $equipo['tipo'], 'R', 0);
+$pdf->Cell(40, 7, '', 'L', 0);
+                                                /*ESTO CONTROLA EL BORDE*/
+$pdf->Cell(65, 7, ' CLAVE: ' . $equipo['clave'], 'LR', 0);
 $pdf->Cell(50, 7, '', 'R', 1, 'C');
 
-$pdf->Cell(40, 7, $pdf->Image('../assets/img/logo_header.png', $pdf->GetX() + 5, $pdf->GetY() - 5, 30), 'LR', 0, 'C');
-$pdf->Cell(60, 7, ' MARCA: ' . $equipo['marca'], 'R', 0);
-$pdf->Cell(50, 7, $pdf->Image($rutaBarcode, $pdf->GetX() + 5, $pdf->GetY() - 5, 40, 18), 'R', 1, 'C');
+$pdf->Cell(40, 7, '', '', 0);
+$pdf->Cell(65, 7, ' TIPO: ' . $equipo['tipo'], 'LR', 0);
+$pdf->Cell(50, 7, '', '', 1, 'C');
 
-$pdf->Cell(40, 7, '', 'LR', 0);
-$pdf->Cell(60, 7, ' MODELO: ' . $equipo['modelo'], 'R', 0);
-$pdf->Cell(50, 7, '', 'R', 1, 'C');
+$pdf->Cell(40, 7, $pdf->Image('../assets/img/logo_header.png', $pdf->GetX() + 5, $pdf->GetY() - 5, 30), '', 0, 'C');
+$pdf->Cell(65, 7, ' MARCA: ' . $equipo['marca'], 'LR', 0);
+$pdf->Cell(50, 7, $pdf->Image($rutaBarcode, $pdf->GetX() + 5, $pdf->GetY() - 5, 40, 18), '', 1, 'C');
 
-$pdf->Cell(40, 7, '', 'BLR', 0);
-$pdf->Cell(60, 7, ' NO. SERIE: ' . $equipo['no_serie'], 'BR', 0);
-$pdf->Cell(50, 7, '', 'BR', 1, 'C');
+$pdf->Cell(40, 7, '', '', 0);
+$pdf->Cell(65, 7, ' MODELO: ' . $equipo['modelo'], 'LR', 0);
+$pdf->Cell(50, 7, '', '', 1, 'C');
+
+$pdf->Cell(40, 7, '', '', 0);
+$pdf->Cell(65, 7, ' NO. SERIE: ' . $equipo['no_serie'], 'LR', 0);
+$pdf->Cell(50, 7, '', '', 1, 'C');
 
 
 

@@ -2,10 +2,14 @@
     "name": "brandongl/inventario_ti",
     "authors": [
         {
-            "name": "BranDev08"
+            "name": "BranDev103"
         }
     ],
-    "require": {
+    "require":
+
+     {
+        "chillerlan/php-qrcode": "^6.0",
         "picqer/php-barcode-generator": "^3.3"
     }
+  
 }

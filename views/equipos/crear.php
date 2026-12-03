@@ -83,13 +83,13 @@ require "../../config/conexion.php";
                         <label>Tipo</label>
                         <select name="tipo">
                             <option value=""></option>
-                            <option value="laptop">Laptop</option>
-                            <option value="escritorio">Escritorio</option>
-                            <option value="telefono">Teléfono</option>
-                            <option value="impresora">Impresora</option>
-                            <option value="switch">Switch</option>
-                            <option value="celular">Celular</option>
-                            <option value="periferico">Periférico</option>
+                            <option value="Laptop">Laptop</option>
+                            <option value="Escritorio">Escritorio</option>
+                            <option value="Telefono">Teléfono</option>
+                            <option value="Impresora">Impresora</option>
+                            <option value="Switch">Switch</option>
+                            <option value="Celular">Celular</option>
+                            <option value="Periferico">Periférico</option>
                         </select>
                     </div>
 
