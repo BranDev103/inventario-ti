@@ -86,6 +86,7 @@ function generarPrefijo($tipo)
         'escritorio' => 'CPU',
         'telefono' => 'TEL',
         'impresora' => 'IMP',
+        'plotter' => 'PLT',
         'switch' => 'SWT',
         'celular' => 'CEL',
         'periferico' => 'PER'

@@ -87,6 +87,7 @@ require "../../config/conexion.php";
                             <option value="Escritorio">Escritorio</option>
                             <option value="Telefono">Teléfono</option>
                             <option value="Impresora">Impresora</option>
+                            <option value="Plotter">Plotter</option>
                             <option value="Switch">Switch</option>
                             <option value="Celular">Celular</option>
                             <option value="Periferico">Periférico</option>
