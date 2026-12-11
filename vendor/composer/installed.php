@@ -3,7 +3,7 @@
         'name' => 'brandongl/inventario_ti',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'f3706acf1c3842c7aef165c4d19157fb8525fb7a',
+        'reference' => '039edfd440c874ef83c7e68f8920e8cbbb669a51',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'brandongl/inventario_ti' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'f3706acf1c3842c7aef165c4d19157fb8525fb7a',
+            'reference' => '039edfd440c874ef83c7e68f8920e8cbbb669a51',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
