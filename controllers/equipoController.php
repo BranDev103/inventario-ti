@@ -3,6 +3,7 @@
 require "../config/conexion.php";
 
 
+
 if (isset($_POST['guardar'])) {
 
     /* $nombre = $_POST['nombre'];*/ //ELiminar este campo
